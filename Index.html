@@ -1,231 +1,397 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Batshotshoe Kr8tives | Signage & Printing</title>
-<header>
-    <div>
-        <h1>Batshotshoe Kr8tives</h1>
-        <p>
-            Professional Signage, Printing & Branding Solutions
-            That Make Your Business Stand Out.
-        </p>
-        <a href="#contact" class="btn">Get a Free Quote</a>
-    </div>
-</header>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
-body{
-background:#f4f4f4;
-color:#333;
-line-height:1.7;
+html {
+    scroll-behavior: smooth;
 }
 
-header{
-    background:
-    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
     url("hero-image.jpg");
 
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
 }
 
-header h1{
-font-size:3.5rem;
-margin-bottom:10px;
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    border-radius: 15px;
 }
 
-header p{
-font-size:1.2rem;
-max-width:800px;
-margin:auto;
+header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
 }
 
-.btn{
-display:inline-block;
-margin-top:30px;
-padding:15px 35px;
-background:#ff6a00;
-color:white;
-text-decoration:none;
-font-weight:bold;
-border-radius:30px;
-transition:.3s;
+header p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: auto;
 }
 
-.btn:hover{
-background:#e55d00;
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: #ff6a00;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: .3s;
 }
 
-nav{
-background:#111;
-padding:15px;
-position:sticky;
-top:0;
-z-index:999;
+.btn:hover {
+    background: #e55d00;
 }
 
-nav ul{
-display:flex;
-justify-content:center;
-list-style:none;
-flex-wrap:wrap;
+/* NAVIGATION */
+
+nav {
+    background: #111;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
 }
 
-nav li{
-margin:10px 20px;
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
 }
 
-nav a{
-color:white;
-text-decoration:none;
-font-weight:600;
+nav li {
+    margin: 10px 20px;
 }
 
-nav a:hover{
-color:#ff6a00;
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
 }
 
-section{
-max-width:1200px;
-margin:auto;
-padding:70px 20px;
+nav a:hover {
+    color: #ff6a00;
 }
 
-h2{
-font-size:2rem;
-margin-bottom:20px;
-color:#111;
-position:relative;
+/* SECTIONS */
+
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 20px;
 }
 
-h2::after{
-content:"";
-display:block;
-width:80px;
-height:4px;
-background:#ff6a00;
-margin-top:8px;
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #111;
 }
 
-.about{
-font-size:17px;
+h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #ff6a00;
+    margin-top: 8px;
 }
 
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:25px;
-margin-top:30px;
+.about {
+    font-size: 17px;
 }
 
-.card{
-background:white;
-padding:25px;
-border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-transition:.3s;
+/* SLIDESHOW */
+
+.slideshow-section {
+    text-align: center;
 }
 
-.card:hover{
-transform:translateY(-8px);
+.slideshow-section h2::after {
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.card h3{
-color:#ff6a00;
-margin-bottom:15px;
+.slideshow {
+    position: relative;
+    max-width: 950px;
+    height: 500px;
+    margin: 35px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #111;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
 }
 
-.process{
-background:#111;
-color:white;
-padding:60px 20px;
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
 }
 
-.process h2{
-color:white;
+.slide.active {
+    display: block;
+    animation: fadeEffect 1s;
 }
 
-.process ol{
-margin-left:20px;
-margin-top:20px;
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #111;
 }
 
-.process li{
-margin-bottom:15px;
+@keyframes fadeEffect {
+    from { opacity: .4; }
+    to { opacity: 1; }
 }
 
-.list{
-columns:2;
-margin-top:20px;
+/* SLIDESHOW BUTTONS */
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,.65);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: .3s;
 }
 
-.list li{
-margin-bottom:10px;
+.prev {
+    left: 15px;
 }
 
-.cta{
-background:#ff6a00;
-color:white;
-text-align:center;
-padding:80px 20px;
+.next {
+    right: 15px;
 }
 
-.cta h2{
-color:white;
+.prev:hover, .next:hover {
+    background: #ff6a00;
 }
 
-.cta h2::after{
-background:white;
-margin:auto;
+/* SLIDE INDICATORS */
+
+.dots {
+    text-align: center;
+    margin-top: 15px;
 }
 
-footer{
-background:#111;
-color:#ddd;
-text-align:center;
-padding:30px;
+.dot {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    margin: 5px;
+    background: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: .3s;
 }
 
-@media(max-width:768px){
-
-header h1{
-font-size:2.4rem;
+.dot.active {
+    background: #ff6a00;
+    transform: scale(1.2);
 }
 
-.list{
-columns:1;
+/* SERVICE CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 25px;
+    margin-top: 30px;
 }
 
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
 }
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #ff6a00;
+    margin-bottom: 15px;
+}
+
+/* PROCESS */
+
+.process {
+    background: #111;
+    color: white;
+    padding: 60px 20px;
+}
+
+.process h2 {
+    color: white;
+}
+
+.process ol {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.process li {
+    margin-bottom: 15px;
+}
+
+/* INDUSTRIES */
+
+.list {
+    columns: 2;
+    margin-top: 20px;
+}
+
+.list li {
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+
+.cta {
+    background: #ff6a00;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta h2::after {
+    background: white;
+    margin: 8px auto;
+}
+
+footer {
+    background: #111;
+    color: #ddd;
+    text-align: center;
+    padding: 30px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width:768px) {
+
+    header h1 {
+        font-size: 2.4rem;
+    }
+
+    .list {
+        columns: 1;
+    }
+
+    .slideshow {
+        height: 320px;
+    }
+
+    nav li {
+        margin: 8px 10px;
+    }
+}
+
+@media(max-width:480px) {
+
+    .slideshow {
+        height: 250px;
+    }
+
+    .prev, .next {
+        padding: 10px;
+        font-size: 20px;
+    }
+
+    .logo {
+        width: 120px;
+        height: 120px;
+    }
+}
+
 </style>
-
 </head>
 
 <body>
 
-<nav>
+<!-- HEADER -->
 
+<header>
+
+    <img
+        src="https://github.com/Andy651/Batshotshoe-kr8ives.github.io/blob/main/Images/Kr8ives.jpg?raw=true"
+        alt="Batshotshoe Kr8tives Logo"
+        class="logo"
+    >
+
+    <h1>Batshotshoe Kr8tives</h1>
+
+    <p>
+        Professional Signage, Printing & Branding Solutions
+        That Make Your Business Stand Out.
+    </p>
+
+    <a href="#contact" class="btn">Get a Free Quote</a>
+
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
 <ul>
 
-<li><a href="#about">About</a></li>
-<li><a href="Services.html">Services</a></li>
-<li><a href="#process">Process</a></li>
-<li><a href="#industries">Industries</a></li>
-<li><a href="#contact">Contact</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#industries">Industries</a></li>
+    <li><a href="#contact">Contact</a></li>
 
 </ul>
-
 </nav>
+
+<!-- ABOUT -->
 
 <section id="about">
 
@@ -259,103 +425,167 @@ we're here to help your brand stand out.
 
 </section>
 
-<section>
+<!-- IMAGE SLIDESHOW -->
 
-<div class="cards">
+<section class="slideshow-section" id="gallery">
 
-<div class="card">
-<h3>Our Mission</h3>
+<h2>Our Recent Projects</h2>
 
-<p>
-To provide innovative, high-quality signage and branding solutions that help
-our clients increase visibility, strengthen their brand identity,
-and attract more customers through professional workmanship,
-dependable service, and lasting value.
-</p>
+<p>Take a look at some of our signage, branding and printing work.</p>
+
+<div class="slideshow" id="slideshow">
+
+    <div class="slide active">
+        <img
+        src="https://github.com/Andy651/Batshotshoe-kr8ives.github.io/blob/main/Images/Warthogpart2.JPG?raw=true"
+        alt="Warthog branding project part 2">
+    </div>
+
+    <div class="slide">
+        <img
+        src="https://github.com/Andy651/Batshotshoe-kr8ives.github.io/blob/main/Images/Warthogpart3.JPG?raw=true"
+        alt="Warthog branding project part 3">
+    </div>
+
+    <div class="slide">
+        <img
+        src="https://github.com/Andy651/Batshotshoe-kr8ives.github.io/blob/main/Images/maloka.jpeg?raw=true"
+        alt="Maloka branding project">
+    </div>
+
+    <div class="slide">
+        <img
+        src="https://github.com/Andy651/Batshotshoe-kr8ives.github.io/blob/main/Images/Wedding.JPG?raw=true"
+        alt="Wedding signage project">
+    </div>
+
+    <div class="slide">
+        <img
+        src="https://github.com/Andy651/Batshotshoe-kr8ives.github.io/blob/main/Images/nicewindowpart2.JPG?raw=true"
+        alt="Window branding and frosting project">
+    </div>
+
+    <!-- PREVIOUS AND NEXT BUTTONS -->
+
+    <button class="prev" onclick="changeSlide(-1)" aria-label="Previous image">
+        &#10094;
+    </button>
+
+    <button class="next" onclick="changeSlide(1)" aria-label="Next image">
+        &#10095;
+    </button>
 
 </div>
 
-<div class="card">
-<h3>Our Vision</h3>
+<!-- SLIDE INDICATORS -->
 
-<p>
-To become a trusted service provider in signage and branding by consistently
-delivering creative solutions, exceptional quality,
-and outstanding customer experiences.
-</p>
+<div class="dots">
 
-</div>
-
-<div class="card">
-<h3>Why Choose Us?</h3>
-
-<ul>
-
-<li>Established in 2010</li>
-<li>Family-owned business</li>
-<li>High-quality materials</li>
-<li>Custom branding solutions</li>
-<li>Professional installations</li>
-<li>Competitive pricing</li>
-<li>Attention to detail</li>
-
-</ul>
-
-</div>
+    <span class="dot active" onclick="showSlide(0)"></span>
+    <span class="dot" onclick="showSlide(1)"></span>
+    <span class="dot" onclick="showSlide(2)"></span>
+    <span class="dot" onclick="showSlide(3)"></span>
+    <span class="dot" onclick="showSlide(4)"></span>
 
 </div>
 
 </section>
 
-<li><a href="#services">Services</a></li>
+<!-- MISSION AND VISION -->
+
+<section>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Our Mission</h3>
+        <p>
+        To provide innovative, high-quality signage and branding solutions
+        that help our clients increase visibility, strengthen their brand identity,
+        and attract more customers through professional workmanship,
+        dependable service, and lasting value.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Our Vision</h3>
+        <p>
+        To become a trusted service provider in signage and branding by consistently
+        delivering creative solutions, exceptional quality,
+        and outstanding customer experiences.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Why Choose Us?</h3>
+        <ul>
+            <li>Established in 2010</li>
+            <li>Family-owned business</li>
+            <li>High-quality materials</li>
+            <li>Custom branding solutions</li>
+            <li>Professional installations</li>
+            <li>Competitive pricing</li>
+            <li>Attention to detail</li>
+        </ul>
+    </div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
 
 <h2>Our Services</h2>
 
 <div class="cards">
 
-<div class="card">
-<h3>Vehicle Branding</h3>
-<p>Vehicle wraps, decals, magnetic signs, partial and full wraps.</p>
-</div>
+    <div class="card">
+        <h3>Vehicle Branding</h3>
+        <p>Vehicle wraps, decals, magnetic signs, partial and full wraps.</p>
+    </div>
 
-<div class="card">
-<h3>Window Frosting</h3>
-<p>Modern frosted vinyl for offices, homes, retail spaces and boardrooms.</p>
-</div>
+    <div class="card">
+        <h3>Window Frosting</h3>
+        <p>Modern frosted vinyl for offices, homes, retail spaces and boardrooms.</p>
+    </div>
 
-<div class="card">
-<h3>Contra Vision Graphics</h3>
-<p>One-way vision window graphics for storefronts, offices and vehicles.</p>
-</div>
+    <div class="card">
+        <h3>Contra Vision Graphics</h3>
+        <p>One-way vision window graphics for storefronts, offices and vehicles.</p>
+    </div>
 
-<div class="card">
-<h3>Pull-Up Banners</h3>
-<p>Professional display banners for exhibitions, conferences and promotions.</p>
-</div>
+    <div class="card">
+        <h3>Pull-Up Banners</h3>
+        <p>Professional display banners for exhibitions, conferences and promotions.</p>
+    </div>
 
-<div class="card">
-<h3>Branded Gazebos</h3>
-<p>Eye-catching gazebos for outdoor events and exhibitions.</p>
-</div>
+    <div class="card">
+        <h3>Branded Gazebos</h3>
+        <p>Eye-catching gazebos for outdoor events and exhibitions.</p>
+    </div>
 
-<div class="card">
-<h3>PVC Boards</h3>
-<p>Lightweight signage for retail, exhibitions and promotional displays.</p>
-</div>
+    <div class="card">
+        <h3>PVC Boards</h3>
+        <p>Lightweight signage for retail, exhibitions and promotional displays.</p>
+    </div>
 
-<div class="card">
-<h3>Chromadek Boards</h3>
-<p>Long-lasting outdoor signage for businesses, schools and construction sites.</p>
-</div>
+    <div class="card">
+        <h3>Chromadek Boards</h3>
+        <p>Long-lasting outdoor signage for businesses, schools and construction sites.</p>
+    </div>
 
-<div class="card">
-<h3>General Signage</h3>
-<p>Custom signage manufactured and installed to suit your business needs.</p>
-</div>
+    <div class="card">
+        <h3>General Signage</h3>
+        <p>Custom signage manufactured and installed to suit your business needs.</p>
+    </div>
 
 </div>
 
 </section>
+
+<!-- PROCESS -->
 
 <section id="process" class="process">
 
@@ -363,19 +593,21 @@ and outstanding customer experiences.
 
 <ol>
 
-<li><strong>Consultation</strong>  Understanding your branding needs.</li>
+    <li><strong>Consultation</strong> – Understanding your branding needs.</li>
 
-<li><strong>Design</strong>  Creating artwork that reflects your business.</li>
+    <li><strong>Design</strong> – Creating artwork that reflects your business.</li>
 
-<li><strong>Production</strong>  Manufacturing using quality materials and precision equipment.</li>
+    <li><strong>Production</strong> – Manufacturing using quality materials and precision equipment.</li>
 
-<li><strong>Installation</strong>  Professional installation for a flawless finish.</li>
+    <li><strong>Installation</strong> – Professional installation for a flawless finish.</li>
 
-<li><strong>Support</strong>  Ongoing customer satisfaction and after-sales support.</li>
+    <li><strong>Support</strong> – Ongoing customer satisfaction and after-sales support.</li>
 
 </ol>
 
 </section>
+
+<!-- INDUSTRIES -->
 
 <section id="industries">
 
@@ -383,22 +615,24 @@ and outstanding customer experiences.
 
 <ul class="list">
 
-<li>Small Businesses</li>
-<li>Corporate Companies</li>
-<li>Retail Stores</li>
-<li>Restaurants</li>
-<li>Hospitality</li>
-<li>Schools</li>
-<li>Property Agencies</li>
-<li>Construction Companies</li>
-<li>Medical Practices</li>
-<li>Churches</li>
-<li>Non-Profit Organisations</li>
-<li>Government Departments</li>
+    <li>Small Businesses</li>
+    <li>Corporate Companies</li>
+    <li>Retail Stores</li>
+    <li>Restaurants</li>
+    <li>Hospitality</li>
+    <li>Schools</li>
+    <li>Property Agencies</li>
+    <li>Construction Companies</li>
+    <li>Medical Practices</li>
+    <li>Churches</li>
+    <li>Non-Profit Organisations</li>
+    <li>Government Departments</li>
 
 </ul>
 
 </section>
+
+<!-- COMMITMENT -->
 
 <section>
 
@@ -420,6 +654,8 @@ with excellence, precision and lasting quality.
 
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact" class="cta">
 
 <h2>Ready to Bring Your Brand to Life?</h2>
@@ -432,11 +668,16 @@ signage and branding solutions that leave a lasting impression.
 <br>
 
 <h3>Kgomotso Tshotshoe: +27 81 542 0204</h3>
+
 <h3>Andries Tshotshoe: [Add phone number]</h3>
-<h3> Email: Batshotshoe@gmail.com</h3>
-<h3> Location: South Africa</h3>
+
+<h3>Email: Batshotshoe@gmail.com</h3>
+
+<h3>Location: South Africa</h3>
 
 </section>
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -445,6 +686,59 @@ signage and branding solutions that leave a lasting impression.
 </p>
 
 </footer>
+
+<!-- SLIDESHOW JAVASCRIPT -->
+
+<script>
+
+let currentSlide = 0;
+
+const slides = document.querySelectorAll(".slide");
+const dots = document.querySelectorAll(".dot");
+
+let slideTimer;
+
+function showSlide(index) {
+
+    slides[currentSlide].classList.remove("active");
+    dots[currentSlide].classList.remove("active");
+
+    currentSlide = (index + slides.length) % slides.length;
+
+    slides[currentSlide].classList.add("active");
+    dots[currentSlide].classList.add("active");
+
+    resetTimer();
+}
+
+function changeSlide(direction) {
+    showSlide(currentSlide + direction);
+}
+
+function autoSlide() {
+    showSlide(currentSlide + 1);
+}
+
+function resetTimer() {
+    clearInterval(slideTimer);
+    slideTimer = setInterval(autoSlide, 4000);
+}
+
+resetTimer();
+
+// Pause slideshow when mouse is over it
+
+const slideshow = document.getElementById("slideshow");
+
+slideshow.addEventListener("mouseenter", () => {
+    clearInterval(slideTimer);
+});
+
+slideshow.addEventListener("mouseleave", () => {
+    resetTimer();
+});
+
+</script>
 
 </body>
 </html>
